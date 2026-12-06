@@ -56,6 +56,11 @@
 
 - **[FundMesh](https://github.com/m03k0103/FundMesh)** — 都道府県別・政治資金収支報告書のネットワーク（ノードグラフ）可視化アプリケーション *(Coming Soon)*
 
+## Other Projects
+
+- **[PodGraph](https://github.com/m03k0103/PodGraph)** ([Live Demo](https://m03k0103.github.io/PodGraph/)) — ポッドキャスター同士・番組間のレギュラー／ゲスト共演関係をネットワークグラフで可視化する Web アプリケーション（React / TypeScript / Spotify Web API）
+- **[SummarizePodcast](https://github.com/m03k0103/SummarizePodcast)** — ポッドキャスト音源の取得から Gemini / Whisper による話者分離文字起こし・日英要約までを一貫処理するローカルツール（Python / Streamlit）
+
 ## Tech Stack & Operations
 
 - **Data & Backend**: Python（スクレイピング・PDF/OCR解析・自動クローラー）, SQLite / Cloudflare D1
