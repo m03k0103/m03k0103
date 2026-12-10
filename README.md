@@ -1,4 +1,4 @@
-# m03k0103
+# Kozzy | sibw.dev @m03k0103
 
 公的データやオープンデータを構造化・可視化するシビックテック／データ可視化ツールを個人開発しています。<br />
 *Independently building civic-tech and data visualization tools that structure public and open data for intuitive exploration.*
