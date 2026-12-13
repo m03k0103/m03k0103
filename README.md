@@ -10,13 +10,13 @@
 <table>
   <tr>
     <td width="46%" valign="top">
-      <a href="https://m03k0103.github.io/Giin/"><img src="./assets/giin.png" alt="Giin — 国会議員 属性データ可視化ダッシュボード" width="100%" /></a>
+      <a href="https://giin.sibw.dev/"><img src="./assets/giin.png" alt="Giin — 国会議員 属性データ可視化ダッシュボード" width="100%" /></a>
     </td>
     <td width="54%" valign="top">
-      <p><a href="https://m03k0103.github.io/Giin/"><strong>Giin</strong></a> — 国会議員 属性データ可視化ダッシュボード</p>
+      <p><a href="https://giin.sibw.dev/"><strong>Giin</strong></a> — 国会議員 属性データ可視化ダッシュボード</p>
       <p>日本の全国会議員（衆・参）の年齢分布・会派構成・出身地・政治資金収支を動的に集計・横断検索できるダッシュボード。</p>
       <p>
-        <a href="https://m03k0103.github.io/Giin/">Live Demo</a> &middot;
+        <a href="https://giin.sibw.dev/">Live Demo</a> &middot;
         <a href="https://github.com/m03k0103/Giin">GitHub</a>
       </p>
       <p><strong>Data:</strong> 衆議院・参議院公式サイト / 総務省（政治資金収支報告書） / 国立社会保障・人口問題研究所 / Wikipedia・Wikidata</p>
@@ -24,28 +24,28 @@
   </tr>
   <tr>
     <td width="46%" valign="top">
-      <a href="https://m03k0103.github.io/PMHub/"><img src="./assets/pmhub.png" alt="PMHub — 政策会議ウォッチ" width="100%" /></a>
+      <a href="https://pmhub.sibw.dev/"><img src="./assets/pmhub.png" alt="PMHub — 政策会議ウォッチ" width="100%" /></a>
     </td>
     <td width="54%" valign="top">
-      <p><a href="https://m03k0103.github.io/PMHub/"><strong>PMHub（政策会議ウォッチ）</strong></a> — 政府審議会・有識者会議ポータル</p>
+      <p><a href="https://pmhub.sibw.dev/"><strong>PMHub（政策会議ウォッチ）</strong></a> — 政府審議会・有識者会議ポータル</p>
       <p>全21省庁の有識者会議・審議会の開催状況や配布資料・議題を横断検索し、会議体別・時系列で可視化する情報集約ポータル。</p>
       <p>
-        <a href="https://m03k0103.github.io/PMHub/">Live Demo</a> &middot;
-        <a href="https://github.com/m03k0103/PMHub">GitHub</a>
+        <a href="https://pmhub.sibw.dev/">Live Demo</a> &middot;
+        <a href="https://github.com/sibw-dev/PMHub">GitHub</a>
       </p>
       <p><strong>Data:</strong> 日本政府 各省庁公式サイト（全21省庁の審議会・有識者会議 公開資料）</p>
     </td>
   </tr>
   <tr>
     <td width="46%" valign="top">
-      <a href="https://m03k0103.github.io/world-blocs/"><img src="./assets/world-blocs.png" alt="World Blocs — 国際枠組み・条約・同盟の可視化比較プラットフォーム" width="100%" /></a>
+      <a href="https://blocs.sibw.dev/"><img src="./assets/world-blocs.png" alt="World Blocs — 国際枠組み・条約・同盟の可視化比較プラットフォーム" width="100%" /></a>
     </td>
     <td width="54%" valign="top">
-      <p><a href="https://m03k0103.github.io/world-blocs/"><strong>World Blocs</strong></a> — 国際枠組み・条約・同盟の可視化比較プラットフォーム</p>
+      <p><a href="https://blocs.sibw.dev/"><strong>World Blocs</strong></a> — 国際枠組み・条約・同盟の可視化比較プラットフォーム</p>
       <p>G7・NATO・EU・CPTPP・RCEP・パリ協定などの多国間枠組みを、世界地図・歴史タイムライン・掛け合わせ比較で探索する可視化ツール。</p>
       <p>
-        <a href="https://m03k0103.github.io/world-blocs/">Live Demo</a> &middot;
-        <a href="https://github.com/m03k0103/world-blocs">GitHub</a>
+        <a href="https://blocs.sibw.dev/">Live Demo</a> &middot;
+        <a href="https://github.com/sibw-dev/world-blocs">GitHub</a>
       </p>
       <p><strong>Data:</strong> 各国際機関・条約公式情報 / Natural Earth (TopoJSON) / 世界銀行・IMF・国連・WEF</p>
     </td>
@@ -54,7 +54,7 @@
 
 ## Currently Building
 
-- **[FundMesh](https://github.com/m03k0103/FundMesh)** — 都道府県別・政治資金収支報告書のネットワーク（ノードグラフ）可視化アプリケーション *(Coming Soon)*
+- **[FundMesh](https://github.com/m03k0103/FundMesh)** ([Live Demo](https://fundmesh.sibw.dev/)) — 都道府県別・政治資金収支報告書のネットワーク（ノードグラフ）可視化アプリケーション *(データ調整中)*
 
 ## Other Projects
 
@@ -71,4 +71,5 @@
 
 ## Links
 
+- Portal: [https://sibw.dev/](https://sibw.dev/)
 - X (Twitter): [https://x.com/m03k0103](https://x.com/m03k0103)
