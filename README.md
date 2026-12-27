@@ -17,7 +17,7 @@
       <p>日本の全国会議員（衆・参）の年齢分布・会派構成・出身地・政治資金収支を動的に集計・横断検索できるダッシュボード。</p>
       <p>
         <a href="https://giin.sibw.dev/">Live Demo</a> &middot;
-        <a href="https://github.com/m03k0103/Giin">GitHub</a>
+        <a href="https://github.com/sibw-dev/Giin">GitHub</a>
       </p>
       <p><strong>Data:</strong> 衆議院・参議院公式サイト / 総務省（政治資金収支報告書） / 国立社会保障・人口問題研究所 / Wikipedia・Wikidata</p>
     </td>
@@ -50,11 +50,21 @@
       <p><strong>Data:</strong> 各国際機関・条約公式情報 / Natural Earth (TopoJSON) / 世界銀行・IMF・国連・WEF</p>
     </td>
   </tr>
+  <tr>
+    <td width="46%" valign="top">
+      <a href="https://mekuru.sibw.dev/"><img src="./assets/mekuru.png" alt="Mekuru（メクル） — 政治資金フロー可視化" width="100%" /></a>
+    </td>
+    <td width="54%" valign="top">
+      <p><a href="https://mekuru.sibw.dev/"><strong>Mekuru（メクル）</strong></a> — 政治資金フロー可視化</p>
+      <p>政治資金収支報告書をもとに、政党・政治団体・法人間の収入・支出フローや寄附者動向をネットワークグラフで可視化する Web アプリケーション。</p>
+      <p>
+        <a href="https://mekuru.sibw.dev/">Live Demo</a> &middot;
+        <a href="https://github.com/sibw-dev/Giin/tree/main/fundmesh">GitHub</a>
+      </p>
+      <p><strong>Data:</strong> 総務省・都道府県選挙管理委員会公表「政治資金収支報告書」</p>
+    </td>
+  </tr>
 </table>
-
-## Currently Building
-
-- **[FundMesh](https://github.com/m03k0103/FundMesh)** ([Live Demo](https://fundmesh.sibw.dev/)) — 都道府県別・政治資金収支報告書のネットワーク（ノードグラフ）可視化アプリケーション *(データ調整中)*
 
 ## Other Projects
 
